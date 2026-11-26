@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mo3z",
+  "version": "${version}",
+  "name": "mo3z Client",
+  "description": "HUD, keystrokes, CPS, armor display, low fire, fullbright and toggle sprint. Press Right Shift for the menu.",
+  "icon": "assets/mo3z/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.mo3z.Mo3zClient"]
+  },
+  "mixins": ["mo3z.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

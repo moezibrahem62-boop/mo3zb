@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.mo3z.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["InGameOverlayRendererMixin", "MouseMixin", "WorldRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
